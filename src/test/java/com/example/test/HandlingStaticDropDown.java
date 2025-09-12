@@ -17,7 +17,7 @@ public class HandlingStaticDropDown
     driver.get("https://www.globalsqa.com/demo-site/select-dropdown-menu/");
     driver.manage().window().maximize();
     driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-    WebElement dropDown = driver.findElement(By.xpath("//selct"));
+    WebElement dropDown = driver.findElement(By.xpath("//select"));
     Select select = new Select(dropDown);
     String FirstSelected = select.getFirstSelectedOption().getText();
     System.out.println("Default selected country is "+FirstSelected);
